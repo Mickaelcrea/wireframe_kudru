@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudru — W11 — Création d'un nouveau dossier (modal)</title>
+<link rel="stylesheet" href="../css/wireframe.css">
+</head>
+<body>
+<header class="wf-bar">
+  <span><strong>KUDRU WIREFRAMES</strong> · <span class="wf-name">W11 — Création d'un nouveau dossier (modal)</span></span>
+  <nav>
+    <a href="W10-etat-vide.html">← W10</a>
+    <a href="../index.html">⌂ Index</a>
+    <a href="W12-dossier-header.html">W12 →</a>
+  </nav>
+</header>
+<main class="wf-frame">
+<div class="wf-app">
+<aside class="wf-sidebar">
+  <div class="wf-logo"><strong>KUDRU</strong></div>
+  <nav><ul>
+    <li class="">Tableau de bord</li><li class="active">Dossiers</li><li class="">Bibliothèque</li><li class="">Profil & Abonnement</li>
+  </ul>
+  <div class="wf-sep"></div>
+  <ul>
+    <li>Paramètres</li>
+    <li>Aide</li>
+    <li>Déconnexion</li>
+  </ul></nav>
+</aside>
+<div>
+<div class="wf-topbar">
+  <button class="wf-mobile-menu-btn" aria-label="Menu">☰</button>
+  <input class="wf-search" type="text" placeholder="Rechercher un dossier, un document...">
+  <div class="wf-icons">
+    <span class="wf-icon-btn" title="Notifications">🔔</span>
+    <span class="wf-icon-btn" title="Aide">?</span>
+    <span class="wf-avatar">SL</span>
+  </div>
+</div>
+<div class="wf-page">
+
+  <div class="wf-page-header">
+    <h1>Mes dossiers</h1>
+  </div>
+
+  <div style="opacity: 0.4;">
+    <table class="wf-table">
+      <thead><tr><th>Référence</th><th>Adresse</th><th>Statut</th></tr></thead>
+      <tbody>
+        <tr><td class="wf-mono">DSR-2026-0042</td><td>12 rue des Lilas, Antony</td><td>En négociation</td></tr>
+        <tr><td class="wf-mono">DSR-2026-0041</td><td>5 rue Pasteur, Massy</td><td>À signer</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="wf-modal-backdrop">
+    <div class="wf-modal">
+      <div class="wf-modal-header">
+        <h2>Nouveau dossier</h2>
+        <p class="wf-small wf-muted">Saisissez l'adresse du bien. L'agent IA va automatiquement collecter les 17 catégories de données.</p>
+      </div>
+      <form>
+        <div class="wf-form-group">
+          <label>Adresse du bien *</label>
+          <input class="wf-input" type="text" placeholder="Ex : 12 rue des Lilas, 92160 Antony">
+          <p class="wf-form-help">L'auto-complétion vous proposera les adresses correspondantes</p>
+        </div>
+        <div class="wf-form-group">
+          <label>Type de transaction</label>
+          <select class="wf-select"><option>Vente</option><option>Location</option><option>Estimation seule</option></select>
+        </div>
+        <div class="wf-form-group">
+          <label>Type de bien (optionnel)</label>
+          <select class="wf-select"><option>À détecter automatiquement</option><option>Maison</option><option>Appartement</option><option>Terrain</option><option>Local commercial</option></select>
+        </div>
+        <div class="wf-form-group">
+          <label>Référence interne (optionnel)</label>
+          <input class="wf-input" type="text" placeholder="Ex : Dossier Durand">
+        </div>
+      </form>
+      <div class="wf-modal-footer">
+        <button class="wf-btn">Annuler</button>
+        <a href="W33-etat-chargement.html" class="wf-btn wf-btn-primary">Créer & lancer la collecte IA</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudru — W22 — Document — Confirmation & partage</title>
+<link rel="stylesheet" href="../css/wireframe.css">
+</head>
+<body>
+<header class="wf-bar">
+  <span><strong>KUDRU WIREFRAMES</strong> · <span class="wf-name">W22 — Document — Confirmation & partage</span></span>
+  <nav>
+    <a href="W21-doc-edition.html">← W21</a>
+    <a href="../index.html">⌂ Index</a>
+    <a href="W23-doc-conformite.html">W23 →</a>
+  </nav>
+</header>
+<main class="wf-frame">
+<div class="wf-app">
+<aside class="wf-sidebar">
+  <div class="wf-logo"><strong>KUDRU</strong></div>
+  <nav><ul>
+    <li class="">Tableau de bord</li><li class="active">Dossiers</li><li class="">Bibliothèque</li><li class="">Profil & Abonnement</li>
+  </ul>
+  <div class="wf-sep"></div>
+  <ul>
+    <li>Paramètres</li>
+    <li>Aide</li>
+    <li>Déconnexion</li>
+  </ul></nav>
+</aside>
+<div>
+<div class="wf-topbar">
+  <button class="wf-mobile-menu-btn" aria-label="Menu">☰</button>
+  <input class="wf-search" type="text" placeholder="Rechercher un dossier, un document...">
+  <div class="wf-icons">
+    <span class="wf-icon-btn" title="Notifications">🔔</span>
+    <span class="wf-icon-btn" title="Aide">?</span>
+    <span class="wf-avatar">SL</span>
+  </div>
+</div>
+<div class="wf-page">
+
+  <div style="opacity: 0.4;">
+    <div class="wf-page-header">
+      <h1>Mandat exclusif — M. & Mme Durand</h1>
+    </div>
+  </div>
+
+  <div class="wf-modal-backdrop">
+    <div class="wf-modal" style="max-width: 600px;">
+      <div class="wf-text-center" style="padding: 16px 0 24px;">
+        <div style="width: 64px; height: 64px; border: 3px solid var(--wf-text); border-radius: 50%; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; font-size: 28px;">✓</div>
+        <h2>Document finalisé</h2>
+        <p class="wf-muted">Votre mandat exclusif est prêt et conforme à la loi Hoguet</p>
+      </div>
+
+      <div class="wf-box wf-alt wf-mb">
+        <h4>Téléchargement</h4>
+        <div class="wf-flex wf-mt" style="gap: 8px; flex-wrap: wrap;">
+          <button class="wf-btn">📥 PDF (signature visible)</button>
+          <button class="wf-btn">📥 DOCX (éditable)</button>
+        </div>
+      </div>
+
+      <div class="wf-box wf-alt wf-mb">
+        <h4>Partager</h4>
+        <div class="wf-form-group wf-mt">
+          <label>Lien sécurisé (expire dans 7 jours)</label>
+          <input class="wf-input" type="text" value="https://kudru.app/share/abcd1234efgh5678" readonly>
+        </div>
+        <div class="wf-flex" style="gap: 8px; flex-wrap: wrap;">
+          <button class="wf-btn wf-btn-sm">Copier le lien</button>
+          <button class="wf-btn wf-btn-sm">📧 Envoyer par e-mail</button>
+        </div>
+      </div>
+
+      <div class="wf-box wf-alt">
+        <h4>Signature électronique</h4>
+        <p class="wf-small wf-muted wf-mb">Envoyez le document à signer électroniquement par M. & Mme Durand. Conformité eIDAS.</p>
+        <button class="wf-btn wf-btn-primary">✍️ Lancer la signature électronique</button>
+      </div>
+
+      <div class="wf-modal-footer">
+        <a href="W12-dossier-header.html" class="wf-btn">Retour au dossier</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>

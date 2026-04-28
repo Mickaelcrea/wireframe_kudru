@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudru — Wireframes Phase 2</title>
+<link rel="stylesheet" href="css/wireframe.css">
+<style>
+  .index-hero { background: var(--wf-bg-dark); color: white; padding: 48px 32px; text-align: center; }
+  .index-hero h1 { font-size: 36px; letter-spacing: 4px; margin-bottom: 12px; }
+  .index-hero p { color: #ccc; font-size: 16px; max-width: 720px; margin: 0 auto; }
+  .index-content { padding: 32px; max-width: 1200px; margin: 0 auto; }
+  .index-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 40px; }
+  .index-stat { padding: 20px; border: 1px solid var(--wf-border); text-align: center; }
+  .index-stat strong { display: block; font-size: 32px; margin-bottom: 4px; }
+  .index-stat span { font-size: 12px; text-transform: uppercase; color: var(--wf-text-muted); letter-spacing: 1px; }
+  .parcours { margin-bottom: 40px; }
+  .parcours-title { padding: 12px 16px; background: var(--wf-bg-alt); border-left: 4px solid var(--wf-text); margin-bottom: 16px; font-size: 18px; font-weight: 700; }
+  .wf-list-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .wf-card { display: block; padding: 16px; border: 1px solid var(--wf-border); text-decoration: none; color: var(--wf-text); background: white; transition: background 0.1s; }
+  .wf-card:hover { background: var(--wf-bg-alt); }
+  .wf-card-id { font-family: 'Courier New', monospace; font-size: 13px; color: var(--wf-text-muted); margin-bottom: 4px; }
+  .wf-card-name { font-weight: 600; font-size: 14px; }
+  @media (max-width: 768px) {
+    .index-stats { grid-template-columns: repeat(2, 1fr); }
+    .index-hero { padding: 32px 16px; }
+    .index-hero h1 { font-size: 24px; }
+    .index-content { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<header class="index-hero">
+  <h1>KUDRU</h1>
+  <p>Wireframes basse-fidélité — Phase 2 Élaboration · Bloc 4</p>
+  <p style="margin-top: 16px; font-size: 14px;">35 wireframes couvrant l'intégralité du périmètre Must Have du MVP</p>
+</header>
+
+<main class="index-content">
+  <div class="index-stats">
+    <div class="index-stat"><strong>35</strong><span>Wireframes</span></div>
+    <div class="index-stat"><strong>6</strong><span>Parcours utilisateurs</span></div>
+    <div class="index-stat"><strong>10</strong><span>Épics fonctionnels</span></div>
+    <div class="index-stat"><strong>17</strong><span>Modules de données</span></div>
+  </div>
+
+  <div class="wf-box wf-alt wf-mb">
+    <p class="wf-small">📐 <strong>Convention :</strong> Ces wireframes sont en niveaux de gris uniquement (mode basse-fidélité). Aucune charte graphique n'est appliquée à ce stade. Les typographies représentent leur rôle (titre, label, corps de texte) sans choix esthétique. La charte graphique finale (bleu #1B365D, or #C8A951, Inter/Poppins) sera appliquée ultérieurement sur les maquettes haute fidélité Figma.</p>
+  </div>
+
+  
+    <section class="parcours">
+      <h2 class="parcours-title">Authentification & Onboarding</h2>
+      <div class="wf-list-grid">
+        
+          <a href="wireframes/W01-landing-page.html" class="wf-card">
+            <div class="wf-card-id">W01</div>
+            <div class="wf-card-name">Landing page</div>
+          </a>
+        
+          <a href="wireframes/W02-inscription.html" class="wf-card">
+            <div class="wf-card-id">W02</div>
+            <div class="wf-card-name">Inscription</div>
+          </a>
+        
+          <a href="wireframes/W03-connexion.html" class="wf-card">
+            <div class="wf-card-id">W03</div>
+            <div class="wf-card-name">Connexion</div>
+          </a>
+        
+          <a href="wireframes/W04-mot-de-passe-oublie.html" class="wf-card">
+            <div class="wf-card-id">W04</div>
+            <div class="wf-card-name">Récupération mot de passe</div>
+          </a>
+        
+          <a href="wireframes/W05-onboarding-1.html" class="wf-card">
+            <div class="wf-card-id">W05</div>
+            <div class="wf-card-name">Onboarding — étape 1 (Bienvenue)</div>
+          </a>
+        
+          <a href="wireframes/W06-onboarding-2.html" class="wf-card">
+            <div class="wf-card-id">W06</div>
+            <div class="wf-card-name">Onboarding — étape 2 (Profil)</div>
+          </a>
+        
+          <a href="wireframes/W07-onboarding-3.html" class="wf-card">
+            <div class="wf-card-id">W07</div>
+            <div class="wf-card-name">Onboarding — étape 3 (Premier dossier)</div>
+          </a>
+        
+      </div>
+    </section>
+  
+    <section class="parcours">
+      <h2 class="parcours-title">Dashboard & Gestion des dossiers</h2>
+      <div class="wf-list-grid">
+        
+          <a href="wireframes/W08-tableau-de-bord.html" class="wf-card">
+            <div class="wf-card-id">W08</div>
+            <div class="wf-card-name">Tableau de bord</div>
+          </a>
+        
+          <a href="wireframes/W09-liste-dossiers.html" class="wf-card">
+            <div class="wf-card-id">W09</div>
+            <div class="wf-card-name">Liste des dossiers</div>
+          </a>
+        
+          <a href="wireframes/W10-etat-vide.html" class="wf-card">
+            <div class="wf-card-id">W10</div>
+            <div class="wf-card-name">État vide — aucun dossier</div>
+          </a>
+        
+          <a href="wireframes/W11-creation-dossier.html" class="wf-card">
+            <div class="wf-card-id">W11</div>
+            <div class="wf-card-name">Création d'un nouveau dossier (modal)</div>
+          </a>
+        
+          <a href="wireframes/W12-dossier-header.html" class="wf-card">
+            <div class="wf-card-id">W12</div>
+            <div class="wf-card-name">Vue détail dossier — Header</div>
+          </a>
+        
+      </div>
+    </section>
+  
+    <section class="parcours">
+      <h2 class="parcours-title">Dossier en cours</h2>
+      <div class="wf-list-grid">
+        
+          <a href="wireframes/W13-dossier-modules.html" class="wf-card">
+            <div class="wf-card-id">W13</div>
+            <div class="wf-card-name">Dossier — Onglet 17 modules (synthèse)</div>
+          </a>
+        
+          <a href="wireframes/W14-dossier-module-detail.html" class="wf-card">
+            <div class="wf-card-id">W14</div>
+            <div class="wf-card-name">Dossier — Module développé (Cadastre)</div>
+          </a>
+        
+          <a href="wireframes/W15-dossier-chat-ia.html" class="wf-card">
+            <div class="wf-card-id">W15</div>
+            <div class="wf-card-name">Dossier — Chat IA</div>
+          </a>
+        
+          <a href="wireframes/W16-dossier-documents.html" class="wf-card">
+            <div class="wf-card-id">W16</div>
+            <div class="wf-card-name">Dossier — Documents</div>
+          </a>
+        
+          <a href="wireframes/W17-dossier-3d-cadastre.html" class="wf-card">
+            <div class="wf-card-id">W17</div>
+            <div class="wf-card-name">Dossier — Vue 3D cadastrale</div>
+          </a>
+        
+          <a href="wireframes/W18-dossier-capture-vocale.html" class="wf-card">
+            <div class="wf-card-id">W18</div>
+            <div class="wf-card-name">Dossier — Capture vocale</div>
+          </a>
+        
+          <a href="wireframes/W19-dossier-parties.html" class="wf-card">
+            <div class="wf-card-id">W19</div>
+            <div class="wf-card-name">Dossier — Parties prenantes</div>
+          </a>
+        
+      </div>
+    </section>
+  
+    <section class="parcours">
+      <h2 class="parcours-title">Génération de documents</h2>
+      <div class="wf-list-grid">
+        
+          <a href="wireframes/W20-doc-selection.html" class="wf-card">
+            <div class="wf-card-id">W20</div>
+            <div class="wf-card-name">Document — Sélection du type</div>
+          </a>
+        
+          <a href="wireframes/W21-doc-edition.html" class="wf-card">
+            <div class="wf-card-id">W21</div>
+            <div class="wf-card-name">Document — Aperçu & édition</div>
+          </a>
+        
+          <a href="wireframes/W22-doc-confirmation.html" class="wf-card">
+            <div class="wf-card-id">W22</div>
+            <div class="wf-card-name">Document — Confirmation & partage</div>
+          </a>
+        
+          <a href="wireframes/W23-doc-conformite.html" class="wf-card">
+            <div class="wf-card-id">W23</div>
+            <div class="wf-card-name">Document — État de conformité</div>
+          </a>
+        
+      </div>
+    </section>
+  
+    <section class="parcours">
+      <h2 class="parcours-title">Bibliothèque & historique</h2>
+      <div class="wf-list-grid">
+        
+          <a href="wireframes/W24-bibliotheque-liste.html" class="wf-card">
+            <div class="wf-card-id">W24</div>
+            <div class="wf-card-name">Bibliothèque — Liste des documents</div>
+          </a>
+        
+          <a href="wireframes/W25-bibliotheque-recherche.html" class="wf-card">
+            <div class="wf-card-id">W25</div>
+            <div class="wf-card-name">Bibliothèque — Recherche & filtres</div>
+          </a>
+        
+          <a href="wireframes/W26-bibliotheque-document.html" class="wf-card">
+            <div class="wf-card-id">W26</div>
+            <div class="wf-card-name">Bibliothèque — Document archivé</div>
+          </a>
+        
+      </div>
+    </section>
+  
+    <section class="parcours">
+      <h2 class="parcours-title">Profil & Abonnement</h2>
+      <div class="wf-list-grid">
+        
+          <a href="wireframes/W27-profil-mandataire.html" class="wf-card">
+            <div class="wf-card-id">W27</div>
+            <div class="wf-card-name">Profil mandataire</div>
+          </a>
+        
+          <a href="wireframes/W28-abonnement.html" class="wf-card">
+            <div class="wf-card-id">W28</div>
+            <div class="wf-card-name">Abonnement</div>
+          </a>
+        
+          <a href="wireframes/W29-parametres.html" class="wf-card">
+            <div class="wf-card-id">W29</div>
+            <div class="wf-card-name">Paramètres</div>
+          </a>
+        
+          <a href="wireframes/W30-wall-freemium.html" class="wf-card">
+            <div class="wf-card-id">W30</div>
+            <div class="wf-card-name">Wall freemium</div>
+          </a>
+        
+      </div>
+    </section>
+  
+    <section class="parcours">
+      <h2 class="parcours-title">États transverses</h2>
+      <div class="wf-list-grid">
+        
+          <a href="wireframes/W31-notifications.html" class="wf-card">
+            <div class="wf-card-id">W31</div>
+            <div class="wf-card-name">Notifications in-app</div>
+          </a>
+        
+          <a href="wireframes/W32-modal-consentement.html" class="wf-card">
+            <div class="wf-card-id">W32</div>
+            <div class="wf-card-name">Modal consentement RGPD / vocale</div>
+          </a>
+        
+          <a href="wireframes/W33-etat-chargement.html" class="wf-card">
+            <div class="wf-card-id">W33</div>
+            <div class="wf-card-name">État de chargement (collecte IA)</div>
+          </a>
+        
+          <a href="wireframes/W34-etat-erreur.html" class="wf-card">
+            <div class="wf-card-id">W34</div>
+            <div class="wf-card-name">État d'erreur</div>
+          </a>
+        
+          <a href="wireframes/W35-confirmation-suppression.html" class="wf-card">
+            <div class="wf-card-id">W35</div>
+            <div class="wf-card-name">Confirmation de suppression</div>
+          </a>
+        
+      </div>
+    </section>
+  
+
+  <footer style="margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--wf-border-light); text-align: center; color: var(--wf-text-muted); font-size: 12px;">
+    Kudru © 2026 · Phase 2 Élaboration · Bloc 4 — Modélisation UX · Document confidentiel
+  </footer>
+</main>
+</body>
+</html>

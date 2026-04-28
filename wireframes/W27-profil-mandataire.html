@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudru — W27 — Profil mandataire</title>
+<link rel="stylesheet" href="../css/wireframe.css">
+</head>
+<body>
+<header class="wf-bar">
+  <span><strong>KUDRU WIREFRAMES</strong> · <span class="wf-name">W27 — Profil mandataire</span></span>
+  <nav>
+    <a href="W26-bibliotheque-document.html">← W26</a>
+    <a href="../index.html">⌂ Index</a>
+    <a href="W28-abonnement.html">W28 →</a>
+  </nav>
+</header>
+<main class="wf-frame">
+<div class="wf-app">
+<aside class="wf-sidebar">
+  <div class="wf-logo"><strong>KUDRU</strong></div>
+  <nav><ul>
+    <li class="">Tableau de bord</li><li class="">Dossiers</li><li class="">Bibliothèque</li><li class="active">Profil & Abonnement</li>
+  </ul>
+  <div class="wf-sep"></div>
+  <ul>
+    <li>Paramètres</li>
+    <li>Aide</li>
+    <li>Déconnexion</li>
+  </ul></nav>
+</aside>
+<div>
+<div class="wf-topbar">
+  <button class="wf-mobile-menu-btn" aria-label="Menu">☰</button>
+  <input class="wf-search" type="text" placeholder="Rechercher un dossier, un document...">
+  <div class="wf-icons">
+    <span class="wf-icon-btn" title="Notifications">🔔</span>
+    <span class="wf-icon-btn" title="Aide">?</span>
+    <span class="wf-avatar">SL</span>
+  </div>
+</div>
+<div class="wf-page">
+
+  <div class="wf-page-header">
+    <h1>Profil mandataire</h1>
+    <p class="wf-subtitle">Ces informations sont auto-insérées dans tous vos documents (mentions loi Hoguet)</p>
+  </div>
+
+  <div class="wf-tabs">
+<div class="wf-tab active">Profil</div><div class="wf-tab ">Abonnement</div><div class="wf-tab ">Paramètres</div>
+</div>
+
+  <div class="wf-grid" style="grid-template-columns: 240px 1fr; gap: 16px;">
+    <div class="wf-box wf-text-center">
+      <div class="wf-placeholder" style="height: 160px;"><span>Photo de profil</span></div>
+      <button class="wf-btn wf-btn-sm wf-mt">Changer la photo</button>
+    </div>
+
+    <div>
+      <div class="wf-box">
+        <div class="wf-box-header">Identité</div>
+        <div class="wf-grid wf-grid-2">
+          <div class="wf-form-group"><label>Prénom</label><input class="wf-input" value="Sophie"></div>
+          <div class="wf-form-group"><label>Nom</label><input class="wf-input" value="Lefèvre"></div>
+        </div>
+        <div class="wf-form-group"><label>E-mail professionnel</label><input class="wf-input" type="email" value="sophie.lefevre@iadfrance.fr"></div>
+        <div class="wf-form-group"><label>Téléphone professionnel</label><input class="wf-input" type="tel" value="06 12 34 56 78"></div>
+      </div>
+
+      <div class="wf-box">
+        <div class="wf-box-header">Informations professionnelles (loi Hoguet)</div>
+        <div class="wf-form-group"><label>Réseau d'affiliation</label><select class="wf-select"><option>IAD France</option></select></div>
+        <div class="wf-form-group"><label>Numéro de carte professionnelle</label><input class="wf-input" value="CPI 9201 2024 000 123 456"></div>
+        <div class="wf-form-group"><label>Organisme de tutelle</label><input class="wf-input" value="CCI Paris Île-de-France"></div>
+        <div class="wf-form-group"><label>Garantie financière (RCP)</label><input class="wf-input" value="Galian — 110 000 €"></div>
+        <div class="wf-form-group"><label>Adresse professionnelle</label><textarea class="wf-textarea">25 rue de la République, 92160 Antony</textarea></div>
+      </div>
+
+      <div class="wf-box">
+        <div class="wf-box-header">Signature</div>
+        <div class="wf-placeholder" style="height: 100px;"><span>Image signature scannée</span></div>
+        <button class="wf-btn wf-btn-sm wf-mt">Importer une signature</button>
+      </div>
+
+      <div class="wf-flex wf-flex-between wf-mt">
+        <button class="wf-btn">Annuler</button>
+        <button class="wf-btn wf-btn-primary">Enregistrer les modifications</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>

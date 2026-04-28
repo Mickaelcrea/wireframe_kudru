@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudru — W09 — Liste des dossiers</title>
+<link rel="stylesheet" href="../css/wireframe.css">
+</head>
+<body>
+<header class="wf-bar">
+  <span><strong>KUDRU WIREFRAMES</strong> · <span class="wf-name">W09 — Liste des dossiers</span></span>
+  <nav>
+    <a href="W08-tableau-de-bord.html">← W08</a>
+    <a href="../index.html">⌂ Index</a>
+    <a href="W10-etat-vide.html">W10 →</a>
+  </nav>
+</header>
+<main class="wf-frame">
+<div class="wf-app">
+<aside class="wf-sidebar">
+  <div class="wf-logo"><strong>KUDRU</strong></div>
+  <nav><ul>
+    <li class="">Tableau de bord</li><li class="active">Dossiers</li><li class="">Bibliothèque</li><li class="">Profil & Abonnement</li>
+  </ul>
+  <div class="wf-sep"></div>
+  <ul>
+    <li>Paramètres</li>
+    <li>Aide</li>
+    <li>Déconnexion</li>
+  </ul></nav>
+</aside>
+<div>
+<div class="wf-topbar">
+  <button class="wf-mobile-menu-btn" aria-label="Menu">☰</button>
+  <input class="wf-search" type="text" placeholder="Rechercher un dossier, un document...">
+  <div class="wf-icons">
+    <span class="wf-icon-btn" title="Notifications">🔔</span>
+    <span class="wf-icon-btn" title="Aide">?</span>
+    <span class="wf-avatar">SL</span>
+  </div>
+</div>
+<div class="wf-page">
+
+  <div class="wf-page-header">
+    <div class="wf-flex wf-flex-between" style="flex-wrap: wrap; gap: 12px;">
+      <h1>Mes dossiers</h1>
+      <a href="W11-creation-dossier.html" class="wf-btn wf-btn-primary">+ Nouveau dossier</a>
+    </div>
+    <p class="wf-subtitle">12 dossiers actifs · 47 archivés</p>
+  </div>
+
+  <div class="wf-flex wf-mb" style="flex-wrap: wrap; gap: 8px;">
+    <input class="wf-input" style="max-width: 320px;" placeholder="🔍 Rechercher (adresse, vendeur, acquéreur...)">
+    <select class="wf-select" style="width: auto;"><option>Tous les statuts</option></select>
+    <select class="wf-select" style="width: auto;"><option>Tous les types</option></select>
+    <select class="wf-select" style="width: auto;"><option>Trié par récent</option></select>
+  </div>
+
+  <table class="wf-table">
+    <thead>
+      <tr>
+        <th>Référence</th>
+        <th>Adresse du bien</th>
+        <th>Vendeur</th>
+        <th>Type</th>
+        <th>Statut</th>
+        <th>Dernière activité</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="wf-mono">DSR-2026-0042</td><td>12 rue des Lilas, Antony</td><td>M. Durand</td><td>Mandat exclusif</td><td><span class="wf-badge">En négociation</span></td><td>il y a 2h</td><td><a href="W12-dossier-header.html">Ouvrir →</a></td></tr>
+      <tr><td class="wf-mono">DSR-2026-0041</td><td>5 rue Pasteur, Massy</td><td>Mme Martin</td><td>Mandat simple</td><td><span class="wf-badge warning">À signer</span></td><td>hier</td><td><a href="W12-dossier-header.html">Ouvrir →</a></td></tr>
+      <tr><td class="wf-mono">DSR-2026-0040</td><td>23 av. Voltaire, Paris 11e</td><td>SCI Voltaire</td><td>Compromis</td><td><span class="wf-badge">Signé</span></td><td>il y a 3j</td><td><a href="W12-dossier-header.html">Ouvrir →</a></td></tr>
+      <tr><td class="wf-mono">DSR-2026-0039</td><td>8 chemin Vert, Sceaux</td><td>Famille Petit</td><td>Estimation</td><td><span class="wf-badge">Brouillon</span></td><td>il y a 5j</td><td><a href="W12-dossier-header.html">Ouvrir →</a></td></tr>
+      <tr><td class="wf-mono">DSR-2026-0038</td><td>17 rue Carnot, Bourg-la-Reine</td><td>Mme Bernard</td><td>Mandat exclusif</td><td><span class="wf-badge">Actif</span></td><td>il y a 1 sem.</td><td><a href="W12-dossier-header.html">Ouvrir →</a></td></tr>
+    </tbody>
+  </table>
+
+  <div class="wf-flex wf-flex-between wf-mt">
+    <span class="wf-small wf-muted">Affichage 1-5 sur 12</span>
+    <div class="wf-flex" style="gap: 4px;">
+      <button class="wf-btn wf-btn-sm">←</button>
+      <button class="wf-btn wf-btn-sm wf-btn-primary">1</button>
+      <button class="wf-btn wf-btn-sm">2</button>
+      <button class="wf-btn wf-btn-sm">3</button>
+      <button class="wf-btn wf-btn-sm">→</button>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>

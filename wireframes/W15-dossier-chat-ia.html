@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudru — W15 — Dossier — Chat IA</title>
+<link rel="stylesheet" href="../css/wireframe.css">
+</head>
+<body>
+<header class="wf-bar">
+  <span><strong>KUDRU WIREFRAMES</strong> · <span class="wf-name">W15 — Dossier — Chat IA</span></span>
+  <nav>
+    <a href="W14-dossier-module-detail.html">← W14</a>
+    <a href="../index.html">⌂ Index</a>
+    <a href="W16-dossier-documents.html">W16 →</a>
+  </nav>
+</header>
+<main class="wf-frame">
+<div class="wf-app">
+<aside class="wf-sidebar">
+  <div class="wf-logo"><strong>KUDRU</strong></div>
+  <nav><ul>
+    <li class="">Tableau de bord</li><li class="active">Dossiers</li><li class="">Bibliothèque</li><li class="">Profil & Abonnement</li>
+  </ul>
+  <div class="wf-sep"></div>
+  <ul>
+    <li>Paramètres</li>
+    <li>Aide</li>
+    <li>Déconnexion</li>
+  </ul></nav>
+</aside>
+<div>
+<div class="wf-topbar">
+  <button class="wf-mobile-menu-btn" aria-label="Menu">☰</button>
+  <input class="wf-search" type="text" placeholder="Rechercher un dossier, un document...">
+  <div class="wf-icons">
+    <span class="wf-icon-btn" title="Notifications">🔔</span>
+    <span class="wf-icon-btn" title="Aide">?</span>
+    <span class="wf-avatar">SL</span>
+  </div>
+</div>
+<div class="wf-page">
+
+  <div class="wf-page-header">
+  <div class="wf-breadcrumb">Dossiers › Dossier #DSR-2026-0042</div>
+  <div class="wf-flex wf-flex-between" style="flex-wrap: wrap; gap: 16px;">
+    <div>
+      <h1>12 rue des Lilas, 92160 Antony</h1>
+      <p class="wf-muted">Maison individuelle · 4 pièces · 95 m² · DPE classe D</p>
+    </div>
+    <div class="wf-flex" style="gap: 8px;">
+      <span class="wf-badge success">Mandat exclusif</span>
+      <span class="wf-badge">En négociation</span>
+      <button class="wf-btn wf-btn-sm">⋯ Actions</button>
+    </div>
+  </div>
+</div>
+  <div class="wf-tabs">
+<div class="wf-tab ">📊 17 modules</div><div class="wf-tab active">💬 Chat IA</div><div class="wf-tab ">📄 Documents</div><div class="wf-tab ">🗺️ Vue 3D</div><div class="wf-tab ">🎙️ Capture vocale</div><div class="wf-tab ">👥 Parties</div>
+</div>
+
+  <div class="wf-chat-layout">
+    <div class="wf-chat-messages">
+      <div class="wf-chat-msg">
+        <div class="wf-chat-author">Assistant Kudru · il y a 5 min</div>
+        Bonjour Sophie ! J'ai terminé la collecte des données pour le bien situé 12 rue des Lilas. Voici ce que j'ai trouvé d'intéressant :
+        <ul style="margin: 8px 0 0 20px;">
+          <li>Le PLU autorise une extension jusqu'à 130 m² d'emprise bâtie</li>
+          <li>3 transactions comparables récentes (prix médian : 5 068 €/m²)</li>
+          <li>DPE classe D (estimation à confirmer avec le diagnostic officiel)</li>
+        </ul>
+        Souhaitez-vous que je génère un mandat exclusif ou une annonce ?
+      </div>
+      <div class="wf-chat-msg user">
+        <div class="wf-chat-author">Vous · il y a 4 min</div>
+        Génère-moi un mandat exclusif pour 485 000 €, durée 3 mois, commission 4%.
+      </div>
+      <div class="wf-chat-msg">
+        <div class="wf-chat-author">Assistant Kudru · il y a 3 min</div>
+        Parfait. J'ai généré le mandat exclusif avec les paramètres suivants :
+        <ul style="margin: 8px 0 0 20px;">
+          <li>Durée : 3 mois</li>
+          <li>Prix : 485 000 € (honoraires inclus)</li>
+          <li>Commission : 4% TTC à la charge du vendeur</li>
+          <li>Toutes les mentions loi Hoguet auto-insérées (votre n° CPI, organisme tutelle, fonds de garantie)</li>
+        </ul>
+        <a href="W21-doc-edition.html" class="wf-btn wf-btn-sm wf-mt">Voir le mandat →</a>
+      </div>
+      <div class="wf-chat-msg user">
+        <div class="wf-chat-author">Vous · à l'instant</div>
+        Peux-tu aussi me préparer une annonce valorisante pour SeLoger et LeBonCoin ?
+      </div>
+      <div class="wf-chat-msg">
+        <div class="wf-chat-author">Assistant Kudru · à l'instant</div>
+        Bien sûr ! Je rédige l'annonce en m'appuyant sur les caractéristiques du bien et l'analyse du marché local. Cela prend environ 30 secondes... ⋯
+      </div>
+    </div>
+    <div class="wf-chat-suggestions">
+      <span class="wf-chat-chip">📄 Générer un compromis</span>
+      <span class="wf-chat-chip">📊 Analyser la rentabilité locative</span>
+      <span class="wf-chat-chip">⚖️ Vérifier la conformité Hoguet</span>
+      <span class="wf-chat-chip">📍 Quels sont les risques ?</span>
+    </div>
+    <div class="wf-chat-input">
+      <input type="text" placeholder="Posez une question ou demandez une action...">
+      <button class="wf-btn wf-btn-sm">🎙️</button>
+      <button class="wf-btn wf-btn-sm wf-btn-primary">Envoyer</button>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>

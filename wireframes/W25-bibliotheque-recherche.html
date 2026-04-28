@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudru — W25 — Bibliothèque — Recherche & filtres</title>
+<link rel="stylesheet" href="../css/wireframe.css">
+</head>
+<body>
+<header class="wf-bar">
+  <span><strong>KUDRU WIREFRAMES</strong> · <span class="wf-name">W25 — Bibliothèque — Recherche & filtres</span></span>
+  <nav>
+    <a href="W24-bibliotheque-liste.html">← W24</a>
+    <a href="../index.html">⌂ Index</a>
+    <a href="W26-bibliotheque-document.html">W26 →</a>
+  </nav>
+</header>
+<main class="wf-frame">
+<div class="wf-app">
+<aside class="wf-sidebar">
+  <div class="wf-logo"><strong>KUDRU</strong></div>
+  <nav><ul>
+    <li class="">Tableau de bord</li><li class="">Dossiers</li><li class="active">Bibliothèque</li><li class="">Profil & Abonnement</li>
+  </ul>
+  <div class="wf-sep"></div>
+  <ul>
+    <li>Paramètres</li>
+    <li>Aide</li>
+    <li>Déconnexion</li>
+  </ul></nav>
+</aside>
+<div>
+<div class="wf-topbar">
+  <button class="wf-mobile-menu-btn" aria-label="Menu">☰</button>
+  <input class="wf-search" type="text" placeholder="Rechercher un dossier, un document...">
+  <div class="wf-icons">
+    <span class="wf-icon-btn" title="Notifications">🔔</span>
+    <span class="wf-icon-btn" title="Aide">?</span>
+    <span class="wf-avatar">SL</span>
+  </div>
+</div>
+<div class="wf-page">
+
+  <div class="wf-page-header">
+    <h1>Recherche avancée</h1>
+    <p class="wf-subtitle">Trouvez précisément le document que vous cherchez parmi vos archives</p>
+  </div>
+
+  <div class="wf-grid" style="grid-template-columns: 280px 1fr; gap: 16px;">
+    <div class="wf-box">
+      <h4>Filtres</h4>
+
+      <div class="wf-form-group wf-mt">
+        <label>Mots-clés</label>
+        <input class="wf-input" placeholder="Ex : Antony, Durand, mandat...">
+      </div>
+
+      <div class="wf-form-group">
+        <label>Recherche sémantique IA</label>
+        <input class="wf-input" placeholder='Ex : "documents avec négociation"'>
+        <p class="wf-form-help">Trouve par sens, pas seulement par mots</p>
+      </div>
+
+      <div class="wf-form-group">
+        <label>Type de document</label>
+        <ul class="wf-list" style="margin-top: 4px;">
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Mandats</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Compromis</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Annonces</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Courriers</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">CR de visite</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Estimations</span></li>
+        </ul>
+      </div>
+
+      <div class="wf-form-group">
+        <label>Période</label>
+        <select class="wf-select"><option>Toutes</option><option>7 derniers jours</option><option>30 derniers jours</option><option>Cette année</option><option>Personnalisé</option></select>
+      </div>
+
+      <div class="wf-form-group">
+        <label>Statut</label>
+        <ul class="wf-list" style="margin-top: 4px;">
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Brouillon</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Finalisé</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Signé</span></li>
+          <li class="wf-flex"><input type="checkbox"> <span class="wf-small">Archivé</span></li>
+        </ul>
+      </div>
+
+      <button class="wf-btn wf-btn-block">Réinitialiser les filtres</button>
+    </div>
+
+    <div>
+      <p class="wf-muted wf-mb">3 résultats trouvés</p>
+      <ul class="wf-list">
+        <li class="wf-list-item">
+          <div class="wf-placeholder" style="height: 60px;"><span>PDF</span></div>
+          <div style="flex: 1;">
+            <strong>Mandat exclusif — Durand</strong><br>
+            <span class="wf-small wf-muted">DSR-2026-0042 · Modifié il y a 2h · 4 pages</span><br>
+            <span class="wf-small">Extrait : "...mandat exclusif d'une durée de 3 mois pour la vente du bien situé 12 rue des Lilas..."</span>
+          </div>
+          <a href="W26-bibliotheque-document.html" class="wf-btn wf-btn-sm">Voir</a>
+        </li>
+        <li class="wf-list-item">
+          <div class="wf-placeholder" style="height: 60px;"><span>PDF</span></div>
+          <div style="flex: 1;">
+            <strong>Compromis de vente — Pasteur</strong><br>
+            <span class="wf-small wf-muted">DSR-2026-0041 · il y a 3j · 12 pages</span><br>
+            <span class="wf-small">Extrait : "...négociation menée entre la SCI Voltaire et Mme Martin..."</span>
+          </div>
+          <a href="W26-bibliotheque-document.html" class="wf-btn wf-btn-sm">Voir</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>
